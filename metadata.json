@@ -1,0 +1,8 @@
+{
+  "name": "Iqbol Restaurant",
+  "description": "Authentic Uzbek cuisine in the heart of Tashkent, serving traditional recipes since 2008.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
